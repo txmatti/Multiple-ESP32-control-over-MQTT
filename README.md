@@ -1,12 +1,6 @@
 # Multiple-ESP32-control-over-MQTT
 This project describes how I controlled multiple automatic doors in a garage from my phone, using an ESP32 board at each door, and a server running on a windows PC.
 
-[https://img.shields.io/badge/build-passing-brightgreen.svg]()
-[https://img.shields.io/badge/license-MIT-blue.svg](LICENSE)
-[https://img.shields.io/badge/platform-ESP32-orange]()
-[https://img.shields.io/badge/mqtt-Mosquitto-5A3CFF]()
-[https://img.shields.io/badge/UI-Node--RED-red]()
-
 ---
 # Features
 **Multiple ESP32 devices** Controlled by a single UI
@@ -21,7 +15,7 @@ This project describes how I controlled multiple automatic doors in a garage fro
 - **Controller (Node-RED)**: UI and access control
 
 <p align="center">
-  ./diagram.png
+  <img src="diagram.png">
 </p>
 
 ---
