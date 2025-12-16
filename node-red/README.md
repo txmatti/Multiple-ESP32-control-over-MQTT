@@ -47,4 +47,4 @@ Name this new group, and put it in the Door controller 1.0 tab. At the very top 
   <img src="screenshots/ui.PNG">
 </p>
 
-That's it!
+That's it! You can of course customize your UI however you want. MQTT in nodes can be used to receive data to the UI from ESP32 clients, and MQTT out nodes to send messages out. ESP clients listen on a given topic, and can be modified to send out whatever MQTT messages and react to received messages however you would like. The possibilities are literally endless.
