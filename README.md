@@ -32,7 +32,7 @@ I no longer have access to any doors I would need to control, and did not docume
 <p align="center">
 	<video src="path/to/video.mp4" width="540" height="960" controls></video>
 </p>
-
+(If the video doesn't load, you may need to download it <a href="doors.mp4">here</a>)
 ---
 # Bill of materials
 
