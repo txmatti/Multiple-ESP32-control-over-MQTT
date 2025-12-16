@@ -28,6 +28,11 @@ By providing control from a **smartphone friendly webUI**, the system became mor
 In my instance the garage doors had **MFZ Ovitor CS 310** controllers, providing screw terminals for up/down/stop controls and **24 V DC**. 
 **Mini 560 PRO** DC-DC step-down boards were used to provide **5 V DC** for the **NodeMCU** and **4-relay module**.
 
+I no longer have access to any doors I would need to control, and did not document this project well while I did, so this is the only low-quality video I have of the full system at work:
+<p align="center">
+	<video src="path/to/video.mp4" width="540" height="960" controls></video>
+</p>
+
 ---
 # Bill of materials
 
