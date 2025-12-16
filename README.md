@@ -38,5 +38,9 @@ The prices fluctuate, but I was able to aqquire these parts for less than 10€ 
 - ESP32 or similar (NodeMCU V1.0: https://www.aliexpress.com/item/1005006246641996.html) 3.25€
 - 5V DC regulator (Mini 560 PRO: https://www.aliexpress.com/item/1005001629723875.html) 2.20€
 - 3 relays with optocouplers (4-relay module: https://www.aliexpress.com/item/1005002867727977.html) 3.43€
+- Jumper wires
 
 ---
+# Installation
+
+See <a href="/NodeMCU"> NodeMCU </a> folder for client setup, <a href="/MQTT">MQTT</a> and <a href="/node-red">node-red</a> for server setup
