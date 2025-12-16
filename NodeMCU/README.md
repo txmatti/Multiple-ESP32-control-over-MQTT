@@ -61,10 +61,10 @@ And finally set the desired topic, in
 client.subscribe("door5");
 ```
 
-And the software is complete! Upload this sketch to your NodeMCU, and watch your mosquitto terminal window. You should see a connection from this client. You can log into your Node-RED ui and press a button to send a message to this client. This client should then react, and reply to this message with "Listening...". If so, everything is as it should, and we can move on to the hardware part!
+And the software is complete! Upload this sketch to your NodeMCU, and watch your mosquitto terminal window. You should see a connection from this client. You can log into your Node-RED UI and press a button to send a message to this client. This client should then react, and reply to this message with "Listening...". If so, everything is as it should, and we can move on to the hardware part!
 
 ---
 
-The exact setup will depend on your door, but for mine, I found a manual containing instructions on where to connect remote buttons for the operation of the door. There was also a 24V DC supply inside the door controller for accessories. This is where I connected my mini560 DC-DC regulator to, to receive 5V DC for my electronics. The output of this regulator is then connected to the VIN pin (not 3.3V !!) of the NodeMCU, and VCC and GND for the 4 relay board. Jumpers can then be connected from the NodeMCU pins (0, 4 and 5 in my example) to the input pins on the relay board, to drive those relays.
+The exact setup will depend on your door, but for mine, I found a manual containing instructions on where to connect remote buttons for the operation of the door. There was also a 24V DC supply inside the door controller for accessories. This is where I connected my mini560 DC-DC regulator to, to receive 5V DC for my electronics. The output of this regulator is then connected to the VIN (not 3.3V !!) and GND pins of the NodeMCU, and VCC and GND for the 4 relay board. Jumpers can then be connected from the NodeMCU pins (0, 4 and 5 in my example) to the input pins on the relay board, to drive those relays.
 
 With my door, the close button was operated by opening the switch, and open and down buttos by closing it. Each relay has a normally-open and normally-closed pin connected to the center pin, so I connceted the normally-closed side and center pin to the close pins of my door, and normally-open and center pins of the up and down relays to the up and down pins of the door. With this part complete, the project was fully functional.
